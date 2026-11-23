@@ -175,4 +175,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 A two-player 12×12 line-matching strategy board game built with React, featuring time-travel move history, directional win detection, and a responsive split-panel interface.
 
-> **Live Demo:** [https://kiranyadav1707.github.io/fiveline-12x12]
+> **Live Demo:** [https://kiranyadav1707.github.io/fiveline-12x12][https://fiveline-12x12.vercel.app/]
