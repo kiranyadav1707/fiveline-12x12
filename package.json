@@ -1,7 +1,7 @@
 {
   "name": "fiveline-12x12",
   "version": "0.1.0",
-  "homepage": "https://kiranyadav1707.github.io/fiveline-12x12",
+  "gh_homepage": "https://kiranyadav1707.github.io/fiveline-12x12",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
@@ -19,7 +19,7 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "deploy": "-d build"
   },
   "eslintConfig": {
     "extends": [
