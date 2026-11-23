@@ -1,0 +1,241 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    -webkit-font-smoothing: auto;
+    -moz-font-smoothing: auto;
+    -moz-osx-font-smoothing: grayscale;
+    font-smoothing: auto;
+    text-rendering: optimizeLegibility;
+    font-smooth: always;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+}
+
+/* body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f4f6f8;
+    color: #1e293b;
+} */
+
+.app-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    display: flex;
+    flex-direction: row;
+    gap: 28px;
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    max-width: 960px;
+    width: 100%;
+}
+
+/* Left Section: Board */
+.board-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.board-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 6px;
+    background-color: #e2e8f0;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #cbd5e1;
+}
+
+.board-grid.game-over {
+    opacity: 0.92;
+}
+
+.cell-circle {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 2px solid #94a3b8;
+    background-color: #ffffff;
+    cursor: pointer;
+    transition: transform 0.12s ease, background-color 0.15s ease;
+}
+
+.cell-circle.empty:hover:not(:disabled) {
+    background-color: #f1f5f9;
+    transform: scale(1.08);
+    border-color: #64748b;
+}
+
+.cell-circle:disabled {
+    cursor: default;
+}
+
+.cell-circle.red {
+    background-color: #ef4444;
+    border-color: #b91c1c;
+}
+
+.cell-circle.green {
+    background-color: #22c55e;
+    border-color: #15803d;
+}
+
+.cell-circle.winning-cell {
+    box-shadow: 0 0 0 3px #facc15;
+    transform: scale(1.1);
+}
+
+/* Right Section: Info Panel */
+.info-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 260px;
+    max-height: 516px;
+}
+
+.panel-title {
+    font-size: 1.25rem;
+    margin-bottom: 14px;
+    color: #0f172a;
+}
+
+.status-banner {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.status-banner.winner-banner {
+    background-color: #fef9c3;
+    border-color: #facc15;
+    color: #854d0e;
+}
+
+.status-indicator {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.status-indicator.red {
+    background-color: #ef4444;
+}
+
+.status-indicator.green {
+    background-color: #22c55e;
+}
+
+.controls-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.control-btn {
+    flex: 1;
+    padding: 8px 10px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.control-btn:hover {
+    background-color: #f1f5f9;
+}
+
+.reset-btn {
+    color: #dc2626;
+    border-color: #fecaca;
+}
+
+.reset-btn:hover {
+    background-color: #fef2f2;
+}
+
+.history-section {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    overflow: hidden;
+}
+
+.history-section h3 {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    color: #475569;
+}
+
+.history-list {
+    list-style: none;
+    overflow-y: auto;
+    padding-right: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.history-btn {
+    width: 100%;
+    text-align: left;
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #334155;
+}
+
+.history-btn:hover {
+    background-color: #e2e8f0;
+}
+
+.history-btn.active {
+    background-color: #2563eb;
+    color: #ffffff;
+    border-color: #1d4ed8;
+    font-weight: 600;
+}
+
+/* Responsive Design for Smaller Screens */
+@media (max-width: 768px) {
+    .game-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cell-circle {
+        width: 24px;
+        height: 24px;
+    }
+
+    .info-panel {
+        width: 100%;
+        max-height: 320px;
+    }
+}
