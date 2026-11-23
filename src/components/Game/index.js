@@ -4,7 +4,6 @@
 //   )
 // };
 
-// export default Game;
 import React, { useState } from "react";
 
 const BOARD_SIZE = 12;

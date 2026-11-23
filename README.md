@@ -165,3 +165,14 @@ fiveline-12x12/
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
+
+# FiveLine 12×12
+
+![React](https://shields.io)
+![JavaScript](https://shields.io)
+![CSS3](https://shields.io)
+![HTML5](https://shields.io)
+
+A two-player 12×12 line-matching strategy board game built with React, featuring time-travel move history, directional win detection, and a responsive split-panel interface.
+
+> **Live Demo:** [https://kiranyadav1707.github.io/fiveline-12x12]
